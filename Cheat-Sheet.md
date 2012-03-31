@@ -134,7 +134,7 @@ Clear an element
 ```ruby
    t.clear
    c.clear
-    r.clear
+   r.clear
 ```
 
 Select an option in a drop down list
