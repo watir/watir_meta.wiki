@@ -5,10 +5,9 @@ Included sites:
 - stackoverflow.com/*watir*
 - twitter.com/watir
 - celerity.rubyforge.org
-- github.com/jarib/watir-webdriver
+- github.com/watir/*
 - wtr.rubyforge.org/rdoc
 - rubygems.org/gems/*watir*
-- github.com/bret/watir
 - watir.com
 - rubyforge.org/pipermail/wtr-core
 - rubyforge.org/pipermail/wtr-development
