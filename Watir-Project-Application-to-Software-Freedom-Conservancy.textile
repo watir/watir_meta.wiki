@@ -1,3 +1,7 @@
+For previous versions of the application see "Charley's":https://gist.github.com/charley/30341088451b6c673b45, "Bret's":https://gist.github.com/bret/d43e5a5df5c5221f0b45 and "Željko's":https://gist.github.com/zeljkofilipin/b4f116c267ae2f102b51 gists.
+
+***
+
 The Software Freedom Conservancy encourages your project to apply for
 Conservancy.  Please be advised that applying doesn't guarantee your
 project can join Conservancy; it's simply the first step in the process
