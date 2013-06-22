@@ -5,6 +5,7 @@ The following are the reference for the latest watir and other gems that help yo
 ## Watir
 
 * [watir](http://rdoc.info/gems/watir/frames)
+* [watir-classic](http://rdoc.info/gems/watir-classic/frames)
 * [watir-webdriver](http://rdoc.info/gems/watir-webdriver/frames)
 
 ## Helps You Be Successful with Watir
