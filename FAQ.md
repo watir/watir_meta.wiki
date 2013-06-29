@@ -174,48 +174,7 @@ To trigger a text field named "my_field" with an onchange event we would do this
     
 ## How do I handle asynchronous javascript / AJAX?
 
-If you include asynchronous JS in your definition of done, you'll need to code around that specifically. There's an open [feature request](http://jira.openqa.org/browse/WTR-166) to have Watir's wait method track XHRs and timers that are launched when the page is loaded, and wait for them as well. That may be tricky to do though, and with an all-volunteer project, it really depends on someone making the time to do it.
-
-In lieu of that, one option is having the application keep track if XHRs and timers that it kicks off, and setting the some value to true when they are all complete. For example:
-
-    def wait_until_loaded(timeout = 30)
-      start_time = Time.now
-      until (however_your_application_reports_its_loaded == 'true')  do
-        sleep 0.1
-        if Time.now - start_time > timeout
-          raise RuntimeError, "Timed out after #{timeout} seconds"
-        end
-      end
-    end
-
-A simpler option is:
-
-    tries = 0
-    until browser.link(:text, /link_to_wait_for/).exists? do
-      sleep 0.5
-      tries += 1
-    end
-    browser.link(:text, /link_to_wait_for/).click
-
-Another option is to retry until timeout or no exception is raised.
-
-    def rescue_wait_retry(exception = Watir::Exception::UnknownObjectException, times = 10, seconds = 2, %block)
-      begin
-        return yield
-      rescue exception => e
-        puts "Caught #{exception}: #{e}. Sleeping #{seconds} seconds." if $DEBUG
-        sleep(seconds)
-        @ie.wait
-        if (times -= 1) > 0
-          puts "Retrying... #{times} times left" if $DEBUG
-          retry
-        end
-      end
-      yield
-    end
-
-    @ie.link(:url, %r|confirmdelete\.action\?educationId|).click #This starts some ajax stuff
-    rescue_wait_retry { @ie.button(:id, 'form_0').click }
+See the [Waiting](http://watirwebdriver.com/waiting/) page.
 
 # Running Tests
 
