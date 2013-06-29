@@ -38,15 +38,51 @@ There are toolbars you can use in Internet Explorer and Firefox. See [Browser De
 
 ## Why do I get an access denied error when trying to access a frame?
 
-See [Frames](/display/WTR/Frames) page.
+See the [Frames](https://github.com/watir/watir/wiki/Frames) page.
 
 ## How do I use regular expressions for object recognition?
 
-See [Regular Expressions](/display/WTR/Regular+Expressions) page.
+Watir allows the tester to use Regular Expressions for object recognition instead of using the full string literal. This is useful for HTML objects that are dynamically created. 
+
+For example in my WebSphere application we may have a link with this URL
+
+     $ie.link(:url, "javascript:PC_7_0_G7_selectTerritory('0',%20'amend')").click
+     
+However this: 'PC_7_0_G7_' will change dependent on the environment. 
+
+With RegEx we could find that link by doing :
+
+     $ie.link(:url, /selectTerritory\('0',%20'amend'\)/).click
+     
+or this
+
+     $ie.link(:url, /javascript.*selectTerritory\('0',%20'amend'\)/).click
+     
+note: '.*' will match any character or digit any number of times.
+
+RegEx contains special characters that need to be escaped. For example here ')' we use the backward slash to escape a closing bracket.
+
+To find out what characters need to be escaped, go into irb, then enter 
+
+    Regexp.escape "javascript:PC_7_0_G7_selectTerritory('0',%20'amend')"
+     
+the escape sequences will be returned
+
+    => "javascript:PC_7_0_G7_selectTerritory\\('0',%20'amend'\\)"
+     
+note: use only one backslash; we are shown two, because they are escaped within a string,
 
 ## I have more than one object of the same name. How do I commit an action on anything but the first one?
 
-See [Multiple Attributes](/display/WTR/Multiple+Attributes) page.
+Lets imagine we have two 'Employees' links. This will click the first link that is found on the page:
+ 
+    $ie.link(:text, 'Employees').click
+ 
+Use this syntax for the second (or more):
+
+    $ie.link(:text => 'Employees', :index  => 1).click
+
+Note that _:index_ is 0-based (ie the first element is index 0).
 
 ## How do I create an application/object map?
 
@@ -62,7 +98,7 @@ then in your test class do:
 
 ## Why does my code work in IRB but not in my .rb script?
 
-See [IRB](/display/WTR/IRB) page.
+See the [Using IRB](https://github.com/watir/watir/wiki/Using-IRB) page.
 
 ## How do I access Any Tag in HTML (DOM) with Watir?
 
