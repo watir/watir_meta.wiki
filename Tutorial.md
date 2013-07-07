@@ -12,7 +12,8 @@ To use the tool, you should have a basic understanding of:
 
 * HTML: This is a basic [HTML tutorial](http://www.w3schools.com/html/).
 * Programming: You should understand programming basics, including variables and simple control structures like "for" loops and "if" statements.
-* Ruby: You do not need to know how to program in Ruby to get started with Watir, but you should learn some Ruby if you really want to get the most out of Watir
+* Ruby: You do not need to know how to program in Ruby to get started with Watir, but you should learn some Ruby if you really want to get the most out of Watir. Check out the [[Cheat Sheet for Ruby]] for basic Ruby information.
+* Most browsers have a toolbar that can be useful in navigating the DOM for pages that you're looking to automate - see the [[Browser Development Toolbar]] page.
 
 # Installation
 
