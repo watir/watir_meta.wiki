@@ -220,9 +220,100 @@ This is the tag in the HTML source:
 You can set individual options using successive _set_s and you can clear everything that is selected with the clearSelection method.  The following code would select every option in the select list and then clear everything.
 
     ie.select_list(:id, 'one').set('Web Testing')
-
     ie.select_list(:id, 'one').set('in Ruby')
-
     ie.select_list(:id, 'one').set('is fun')
-
     ie.select_list(:id, 'one').clearSelection
+
+# Text Fields
+
+Watir _sets_ or _clears_ a text field by looking at the attributes available in the _\<input type="text"\>_ HTML tag. Common attributes are _id_ and _name_.
+
+What you see in the web browser:
+
+<input type="text" id="one" name="typeinme">
+
+This is the tag in the HTML source:
+
+    <input type="text" id="one" name="typeinme">
+
+Note: There is also a file upload element that looks exactly like a text_field with a "Browse" button to the right.
+
+## _id_ Attribute
+
+Watir code to _set_ the text field with the string _Watir World_ using the _id_ attribute:
+
+    ie.text_field(:id, "one").set("Watir World")
+
+Watir code to _clear_ a text field using the _id_ attribute:
+
+    ie.text_field(:id, "one").clear
+
+## _name_ Attribute
+
+Watir code to _set_ the text field with the string _Watir World_ using the _name_ attribute:
+
+    ie.text_field(:name, "typeinme").set("Watir World")
+
+Watir code to _clear_ a text field using the _name_ attribute:
+
+    ie.text_field(:name, "typeinme").clear
+
+# Forms
+
+Forms aren't visible through the browser, but are used a lot in web applications. To find them, look at the HTML source for _\<form\>_ tag. Watir can submit forms in a variety of ways.
+
+## Forms With Buttons
+
+Watir can _submit_ buttons on a web page contained in a form by looking at the attributes available in the _\<input type="submit"\>_ HTML tag. Common attributes are _id_, _name_ and _value_.
+
+This is the tag in the HTML source:
+
+    <form>
+      <input type=<span class="code-quote">"submit" id="one" value="Submit" /></span>
+    </form>
+
+### _id_ Attribute
+
+This is the Watir code you need to click a button that will submit a form using the _id_ attribute:
+
+    ie.button(:id, "one").click
+
+## Forms With No Buttons
+
+There may be input fields on a web page, but no button to submit. Instead, they will allow you to hit Enter/Return on your keyboard. When there is no button to submit the data, we can just submit the form itself.
+
+Watir can _submit_ a form by looking at the attributes available in the _\<form\>_ HTML tag. Common attributes are _id_, _name_, _action_ and _method_.
+
+This is the tag in the HTML source:
+
+    <form  id="one" name="loginform" action="login" method="get">
+      <input />
+    </form>
+
+### _id_ Attribute
+
+Watir code to submit the form using the _id_ attribute:
+
+    ie.form(:id, "one").submit
+
+### _name_ Attribute
+
+Watir code to submit the form using the _name_ attribute:
+
+    ie.form(:name, "loginform").submit
+
+### _action_ Attribute
+
+Watir code to submit the form using the _action_ attribute:
+
+    ie.form(:action, "login").submit
+
+### _method_ Attribute
+
+Watir code to submit the form using the _method_ attribute:
+
+    ie.form(:method, "get").submit
+
+# Frames
+
+See [[Frames]].
