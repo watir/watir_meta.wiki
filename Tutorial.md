@@ -90,3 +90,17 @@ In the example above, enter in your application's URL in place of _mytestsite_.
 
 Watir sends the _goto_ message to Internet Explorer, telling it to enter the address you entered as a method argument in the Address bar, and to direct the browser to that site.
 
+# Page Elements
+
+See [[Page Elements]]
+
+# Finding Page Elements
+
+See [[Finding Page Elements]]
+
+# Running Tests
+
+See:
+
+* [[Test Framework Example with MiniTest]]
+* [[Test Framework Example with RSpec]]
