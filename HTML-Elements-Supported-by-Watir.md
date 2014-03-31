@@ -272,6 +272,20 @@ The below table summarizes some of the more common element types and locators.
       <td> Yes </td> </tr> 
     <tr> 
       <td> text_field </td> 
+      <td> &lt;textarea&gt; </td> 
+      <td> Yes </td> 
+      <td>&nbsp;</td> 
+      <td> No </td> 
+      <td> No </td> 
+      <td> Yes </td> 
+      <td> Yes </td> 
+      <td> Yes </td> 
+      <td> No </td> 
+      <td> Yes </td> 
+      <td> Yes </td> 
+      <td> Yes </td> </tr> 
+<tr> 
+      <td> textarea </td> 
       <td> &lt;input type="password"&gt; &lt;input type="text"&gt; &lt;textarea&gt; </td> 
       <td> Yes </td> 
       <td>&nbsp;</td> 
