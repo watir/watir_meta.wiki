@@ -8,8 +8,8 @@ We'll assume a few things:
 
 ## Contents
 * Install Watir (from the [Watir book](http://watir.com/book/))
-  * [Windows](https://github.com/watir/watirbook/blob/master/installation/windows.md)
-  * [Mac](https://github.com/watir/watirbook/blob/master/installation/mac.md)
-  * [Ubuntu Linux](https://github.com/watir/watirbook/blob/master/installation/ubuntu.md)
+  * [Windows](https://github.com/watir/watirbook/blob/master/manuscript/installation/windows.md)
+  * [Mac](https://github.com/watir/watirbook/blob/master/manuscript/installation/mac.md)
+  * [Ubuntu Linux](https://github.com/watir/watirbook/blob/master/manuscript/installation/ubuntu.md)
 * Install or familiarize yourself with your [[ Browser Development Toolbar]] (optional)
-* Try the exercises in [Watir in 5 Minutes](https://github.com/watir/watirbook/blob/master/main/watir-in-five-minutes.md) from the [Watir book](http://watir.com/book/)
+* Try the exercises in [Quick Start](https://github.com/watir/watirbook/blob/master/manuscript/main/quick_start.md) from the [Watir book](http://watir.com/book/)
