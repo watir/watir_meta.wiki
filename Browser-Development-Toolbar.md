@@ -28,7 +28,7 @@ Another popular developer toolbar for Firefox is called Firebug, and is availabl
 
 ## Chrome
 
-The Developer Toolbar for Chrome is included in the Chrome installation.  Please see the [Chrome Developer Tools documentation](http://code.google.com/chrome/devtools/docs/overview.html) for more information.
+The Developer Toolbar for Chrome is included in the Chrome installation.  Please see the [Chrome Developer Tools documentation](https://developers.google.com/web/tools/chrome-devtools/?hl=en) for more information.
 
 ## Opera
 
